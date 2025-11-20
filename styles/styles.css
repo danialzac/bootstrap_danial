@@ -31,6 +31,16 @@ The keyword !important declares higher priority over the specific style rules fo
   border: none !important;
 }
 
+.btn-warning{
+  background-color: #ea383c !important
+  border:none !important
+}
+
+.btn-warning{
+  background-color: #000
+  color(#fff!important 
+  border: none !important
+
 .btn-primary:hover{
   background-color:rgba(234, 56, 59, 0.7) !important;
   border: none !important;
